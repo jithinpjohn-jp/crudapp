@@ -98,7 +98,7 @@ const TransactionPage = () => {
               className="shadow-sm border-0"
               style={{
                 backgroundColor:
-                  txn.type === "Income" ? "lightblue" : "lightcoral", // Light blue for income, light coral (pinkish) for expense
+                  txn.type === "Income" ? "lightblue" : "lightcoral", 
               }}
             >
               <Card.Body>
@@ -106,7 +106,7 @@ const TransactionPage = () => {
                   <span
                     className="badge px-3 py-2"
                     style={{
-                      backgroundColor: txn.type === "Income" ? "blue" : "red", // Badge color
+                      backgroundColor: txn.type === "Income" ? "blue" : "red",
                       color: "white",
                     }}
                   >
@@ -116,7 +116,7 @@ const TransactionPage = () => {
                     style={{
                       fontSize: "1.2rem",
                       fontWeight: "bold",
-                      color: txn.type === "Income" ? "darkblue" : "darkred", // Text color based on type
+                      color: txn.type === "Income" ? "darkblue" : "darkred", 
                     }}
                   >
                     ₹{txn.amount}

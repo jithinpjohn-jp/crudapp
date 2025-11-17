@@ -45,24 +45,24 @@ const Home = () => {
           <Col md={4}>
             <Card
               className="shadow-sm border-0 p-3"
-              style={{ background: "#e3fcec" }}
+              style={{ background: "white" }}
             >
               <Card.Title>
                 <GiReceiveMoney /> Total Income
               </Card.Title>
-              <h3 className="text-success">₹ {income}</h3>
+              <h3 className="text-success"> {income}</h3>
             </Card>
           </Col>
 
           <Col md={4}>
             <Card
               className="shadow-sm border-0 p-3"
-              style={{ background: "#fdeaea" }}
+              style={{ background: "wheat" }}
             >
               <Card.Title>
                 <GiTakeMyMoney /> Total Expense
               </Card.Title>
-              <h3 className="text-danger">₹ {expense}</h3>
+              <h3 className="text-danger"> {expense}</h3>
             </Card>
           </Col>
         </Row>
